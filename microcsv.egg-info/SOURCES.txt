@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+microcsv/__init__.py
+microcsv/__main__.py
+microcsv/cli.py
+microcsv.egg-info/PKG-INFO
+microcsv.egg-info/SOURCES.txt
+microcsv.egg-info/dependency_links.txt
+microcsv.egg-info/entry_points.txt
+microcsv.egg-info/top_level.txt
